@@ -15,5 +15,5 @@ samples/build*
 .idea
 .DS_Store
 build-tests-*
-
+*.qmlls.ini
 build
